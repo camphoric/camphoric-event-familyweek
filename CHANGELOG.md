@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/camphoric/camphoric-event-familyweek/compare/v2.0.0...v2.0.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** accept camphoric-event-import-spec 2.x alongside 1.x ([41138d8](https://github.com/camphoric/camphoric-event-familyweek/commit/41138d8de285dbae5be7edb57aad922d52fe1891))
+
 ## [2.0.0](https://github.com/camphoric/camphoric-event-familyweek/compare/v1.0.1...v2.0.0) (2026-11-12)
 
 
