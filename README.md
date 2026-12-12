@@ -21,7 +21,7 @@ npm run build                   # compile index.ts to dist/ (what's published)
 scripts/smoke-test-package.sh   # pack it, install it, and load it from its build with plain Node
 ```
 
-The event's source is TypeScript; the published package is its build (`dist/`). The spec is a **peer dependency** (`^1.0.0`), so Camphoric's importer loads
+The event's source is TypeScript; the published package is its build (`dist/`). The spec is a **peer dependency** (`^1.0.0 || ^2.0.0`: the event follows both majors), so Camphoric's importer loads
 one copy of it for every event; a spec major this event doesn't follow fails to install rather than
 nesting a second copy. Camphoric's `RELEASE.md` ("What a spec version means") describes how a new
 spec major is rolled out.
@@ -115,8 +115,8 @@ the server, and earlier versions sign in with a password v0.18.0 refuses):
 
 ```bash
 gh workflow run e2e.yml -f image_tag=v0.20.0-rc.1
-gh workflow run e2e.yml -f spec_version=1.3.0 -f tools_version=3.0.0
-gh workflow run ci.yml -f spec_version=1.3.0 -f tools_version=3.0.0
+gh workflow run e2e.yml -f spec_version=2.0.0 -f tools_version=3.0.1
+gh workflow run ci.yml -f spec_version=2.0.0 -f tools_version=3.0.1
 ```
 
 A version outside this event's range works too, such as a new major or a pre-release
